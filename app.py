@@ -168,5 +168,5 @@ if st.button('Get Recommendations'):
             with cols[i % 5]:  # Ensure we don't go out of bounds
                 # Create and display the poster
                 poster = get_movie_poster(movie)
-                st.image(poster, use_column_width=True)
+                st.image(poster, use_container_width=True)
                 st.markdown(f"**{movie}**")
